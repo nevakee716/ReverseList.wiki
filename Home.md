@@ -9,12 +9,12 @@ Assuming you have a hierarchical tree, this layout allows you to reverse it to d
  ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image1.png)
 
 It will allow you to display that way :
- ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image1.png)
+ ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image1b.png)
 
 ## Installation
 | Just copy the cwLayoutReverseList folder into **custom/XXX/libs/cwLayouts** (XXX is the name of your custom site) |
 | **Node setup (left)** | **Parameter setup (right)** |
-|![](https://github.com/nevakee716/ReverseList/raw/master/screen/image3.png)|
- ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image4.png)
+|![](https://github.com/nevakee716/ReverseList/raw/master/screen/image2.png)|
+ ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image3.png)
 
 Set up the layout you want to use to display the list of Activities in the **Use Layout**. You need to set the name of the JavaScript class.Ex: to display activities in a list, set **cwLayoutList**  Set up the node Id of the last node in the **Last Node** optionEx: here the **Last Node** value is the node ID of the Macro Process node. It will indicate that the reverse option should stop here. You can modify the layout used at the Macro Process level. For example you can try to set the Layout List Box. You can also use behaviours on all nodes of the tree.  |
