@@ -14,7 +14,7 @@ It will allow you to display that way :
 ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image1b.png)
 
 ## Installation
-Just copy the cwLayoutReverseList folder into **custom/XXX/libs/cwLayouts** (XXX is the name of your custom site)
+https://github.com/casewise/cpm/wiki
 
 ### Node setup
 ![](https://github.com/nevakee716/ReverseList/raw/master/screen/image2.png)
